@@ -1,0 +1,16 @@
+{
+  "name": "projetoprisma",
+  "version": "1.0.0",
+  "description": "Projeto utilizando Prisma ORM com PostgreSQL e Docker.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "prisma": "prisma"
+  },
+  "author": "Seu Nome",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "prisma": "^6.19.3"
+  }
+}
